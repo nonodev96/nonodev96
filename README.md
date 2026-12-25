@@ -36,16 +36,16 @@ I maintain the website of [GDG Jaén](https://gdg-jaen.netlify.app) and its even
 <a href="https://github.com/nonodev96/THUMDER">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./cards/thumder-dark.svg">
-    <img src="./cards/thumder-light.svg" alt="THUMDER: Web interface for a DLX processor simulator. My Bachelor's thesis, winner of the “Ada Lovelace” ICT Award." width="480">
+    <img src="./cards/thumder-light.svg" alt="THUMDER: Proyecto final de carrera. Simulador DLX https://thumder.netlify.app/" width="480">
   </picture>
 </a>
 </p>
 
 <p>
-<a href="https://github.com/simidat/nets4learning">
+<a href="https://github.com/SIMIDAT/nets4learning">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./cards/nets4learning-dark.svg">
-    <img src="./cards/nets4learning-light.svg" alt="nets4learning: Web platform for the design and execution of deep learning models for learning" width="480">
+    <img src="./cards/nets4learning-light.svg" alt="nets4learning: Web platform for the design and execution of deep learning models for learning and initiation in the study of deep learning models." width="480">
   </picture>
 </a>
 </p>
