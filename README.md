@@ -27,7 +27,7 @@ I build SaaS products end to end, from the backend to the cloud, and applied AI 
 - [Adversarial attacks explained with a PyTorch example](https://nonodev96.github.io/en/blog/ataques-adversarios-fgsm-pytorch/)
 - [From Docker Compose to production with Traefik](https://nonodev96.github.io/en/blog/docker-compose-produccion-traefik/)
 - [Introducing fastapi-alcazaba](https://nonodev96.github.io/en/blog/fastapi-alcazaba/)
-- Talk: [Introduction to Docker](https://nonodev96.github.io/en/talks/introduccion-docker/) (in Spanish)
+- Talk: [Introduction to Docker](https://nonodev96.github.io/en/talks/introduccion-docker/)
 - Workshop: [Introduction to AI with high-efficiency containers (part 1)](https://github.com/nonodev96/taller-gdg/tree/main/parte-1) (in Spanish)
 - Workshop: [Introduction to AI with high-efficiency containers (part 2)](https://github.com/nonodev96/taller-gdg/tree/main/parte-2) (in Spanish)
 
