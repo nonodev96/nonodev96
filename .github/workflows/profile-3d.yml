@@ -1,4 +1,4 @@
-name: GitHub-Profile-3D-Contrib
+name: Profile cards
 
 on:
   schedule: # 03:00 JST == 18:00 UTC
@@ -8,14 +8,17 @@ on:
 jobs:
   build:
     runs-on: ubuntu-latest
-    name: generate-github-profile-3d-contrib
+    name: Generate profile cards
     steps:
-      - uses: actions/checkout@v3
-      - uses: yoshi389111/github-profile-3d-contrib@0.7.1
+      - uses: actions/checkout@v6
+      - name: Update the README and its cards
+        run: |
+          node scripts/writing.mjs
+          node scripts/cards.mjs
+          node scripts/stats.mjs
+          node scripts/contributions.mjs
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          USERNAME: ${{ github.repository_owner }}
-          SETTING_JSON: "./profile-3d-config.json"
       - name: Commit & Push
         run: |
           git config user.name github-actions

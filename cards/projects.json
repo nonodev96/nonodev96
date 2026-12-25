@@ -1,0 +1,71 @@
+[
+  {
+    "repo": "nonodev96/THUMDER",
+    "fallback": {
+      "description": "Web interface for a DLX processor simulator. My Bachelor's thesis, winner of the “Ada Lovelace” ICT Award.",
+      "topics": [
+        "Angular",
+        "Electron",
+        "Playwright"
+      ],
+      "language": "TypeScript",
+      "homepage": "https://thumder.netlify.app/"
+    }
+  },
+  {
+    "repo": "simidat/nets4learning",
+    "fallback": {
+      "description": "Design and test neural networks in the browser. Developed at the SIMIDAT research group, published in Electronics.",
+      "topics": [
+        "React",
+        "TensorFlow.js"
+      ],
+      "language": "TypeScript",
+      "homepage": "https://simidat.ujaen.es/n4l"
+    }
+  },
+  {
+    "repo": "nonodev96/RNA_SI",
+    "fallback": {
+      "description": "Attacks on generative adversarial networks (GANs). Best Master's Thesis Award.",
+      "topics": [
+        "PyTorch"
+      ],
+      "language": "Jupyter Notebook"
+    }
+  },
+  {
+    "repo": "nonodev96/fastapi-alcazaba",
+    "fallback": {
+      "description": "Security-minded tools for FastAPI: cache, rate limits, sessions, webhooks, a task queue and more.",
+      "topics": [
+        "FastAPI",
+        "Pydantic"
+      ],
+      "language": "Python",
+      "url": "https://pypi.org/project/fastapi-alcazaba/"
+    }
+  },
+  {
+    "repo": "nonodev96/arbol-genealogico",
+    "fallback": {
+      "description": "Family tree editor that runs in the browser and keeps your data on your device.",
+      "topics": [
+        "Angular",
+        "D3.js"
+      ],
+      "language": "TypeScript"
+    }
+  },
+  {
+    "repo": "nonodev96/handsign-multilingual",
+    "fallback": {
+      "description": "Multilingual sign language recognition.",
+      "topics": [
+        "Computer vision"
+      ],
+      "language": "TypeScript",
+      "homepage": "https://nonodev96.github.io/handsign-multilingual/"
+    }
+  }
+]
