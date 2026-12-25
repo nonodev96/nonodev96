@@ -49,7 +49,7 @@ export async function graphql(query, variables) {
   });
   if (!res.ok) throw new Error(`HTTP ${res.status}`);
   const { data, errors } = await res.json();
-  if (errors) throw new Error(errors[0].message);
+  if (errors) throw new Error(errors.map((e) => `${e.message} (${e.path?.join('.')})`).join('; '));
   return data;
 }
 
