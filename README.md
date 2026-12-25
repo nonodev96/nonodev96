@@ -7,7 +7,7 @@
 
 I build SaaS products end to end, from the backend to the cloud, and applied AI solutions. I hold an MSc in Computer Security, and before my current job I spent over two years researching AI and cybersecurity at the University of Jaén, Spain.
 
-**[Website](https://nonodev96.github.io/en)** ([español](https://nonodev96.github.io/)), **[Blog](https://nonodev96.github.io/en/blog)**, **[CV](https://nonodev96.github.io/en/cv)**, **[LinkedIn](https://www.linkedin.com/in/antonio-mudarra-machuca)**
+**[Website](https://nonodev96.github.io/en)** ([español](https://nonodev96.github.io/)), **[Blog](https://nonodev96.github.io/en/blog)**, **[LinkedIn](https://www.linkedin.com/in/antonio-mudarra-machuca)**
 
 ## Tech stack
 
