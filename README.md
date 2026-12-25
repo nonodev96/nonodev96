@@ -30,6 +30,8 @@ I maintain the website of [GDG Jaén](https://gdg-jaen.netlify.app) and its even
 
 ## Projects
 
+<!-- cards:start -->
+
 <p>
 <a href="https://github.com/nonodev96/THUMDER">
   <picture>
@@ -43,7 +45,7 @@ I maintain the website of [GDG Jaén](https://gdg-jaen.netlify.app) and its even
 <a href="https://github.com/simidat/nets4learning">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./cards/nets4learning-dark.svg">
-    <img src="./cards/nets4learning-light.svg" alt="Nets4Learning: Design and test neural networks in the browser. Developed at the SIMIDAT research group, published in Electronics." width="480">
+    <img src="./cards/nets4learning-light.svg" alt="nets4learning: Web platform for the design and execution of deep learning models for learning" width="480">
   </picture>
 </a>
 </p>
@@ -51,8 +53,8 @@ I maintain the website of [GDG Jaén](https://gdg-jaen.netlify.app) and its even
 <p>
 <a href="https://github.com/nonodev96/RNA_SI">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./cards/rna-si-dark.svg">
-    <img src="./cards/rna-si-light.svg" alt="RNA-SI: Attacks on generative adversarial networks (GANs). Best Master's Thesis Award." width="480">
+    <source media="(prefers-color-scheme: dark)" srcset="./cards/rna_si-dark.svg">
+    <img src="./cards/rna_si-light.svg" alt="RNA_SI: Attacks on generative adversarial networks (GANs). Best Master's Thesis Award." width="480">
   </picture>
 </a>
 </p>
@@ -70,7 +72,7 @@ I maintain the website of [GDG Jaén](https://gdg-jaen.netlify.app) and its even
 <a href="https://github.com/nonodev96/arbol-genealogico">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./cards/arbol-genealogico-dark.svg">
-    <img src="./cards/arbol-genealogico-light.svg" alt="Árbol Genealógico: Family tree editor that runs in the browser and keeps your data on your device." width="480">
+    <img src="./cards/arbol-genealogico-light.svg" alt="arbol-genealogico: Family tree editor that runs in the browser and keeps your data on your device." width="480">
   </picture>
 </a>
 </p>
@@ -84,9 +86,20 @@ I maintain the website of [GDG Jaén](https://gdg-jaen.netlify.app) and its even
 </a>
 </p>
 
-Try them online: [THUMDER](https://thumder.netlify.app/), [Nets4Learning](https://simidat.ujaen.es/n4l), [Árbol Genealógico](https://nonodev96.github.io/arbol-genealogico/) and [handsign-multilingual](https://nonodev96.github.io/handsign-multilingual/). I also made a set of [free browser tools](https://nonodev96.github.io/en/tools), including a PDF editor, an image editor and a QR generator.
+Try them online: [THUMDER](https://thumder.netlify.app/) · [nets4learning](https://simidat.ujaen.es/n4l/) · [arbol-genealogico](https://nonodev96.github.io/arbol-genealogico/) · [handsign-multilingual](https://nonodev96.github.io/handsign-multilingual/)
+
+<!-- cards:end -->
+
+I also made a set of [free browser tools](https://nonodev96.github.io/en/tools), including a PDF editor, an image editor and a QR generator.
 
 ## Contributions
+
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./cards/stats-dark.svg">
+    <img src="./cards/stats-light.svg" alt="My GitHub stats, with a rank from S to C based on stars, commits, pull requests, issues, reviews and followers" width="480">
+  </picture>
+</p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-custom-rainbow.svg">

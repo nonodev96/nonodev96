@@ -16,8 +16,10 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
           SETTING_JSON: "./profile-3d-config.json"
-      - name: Project cards
-        run: node scripts/cards.mjs
+      - name: Project and stats cards
+        run: |
+          node scripts/cards.mjs
+          node scripts/stats.mjs
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - name: Commit & Push
