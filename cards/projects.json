@@ -1,0 +1,50 @@
+[
+  {
+    "file": "thumder",
+    "name": "THUMDER",
+    "repo": "nonodev96/THUMDER",
+    "description": "Web interface for a DLX processor simulator. My Bachelor's thesis, winner of the “Ada Lovelace” ICT Award.",
+    "stack": "Angular · Electron · Playwright",
+    "language": "TypeScript"
+  },
+  {
+    "file": "nets4learning",
+    "name": "Nets4Learning",
+    "repo": "simidat/nets4learning",
+    "description": "Design and test neural networks in the browser. Developed at the SIMIDAT research group, published in Electronics.",
+    "stack": "React · TensorFlow.js",
+    "language": "TypeScript"
+  },
+  {
+    "file": "rna-si",
+    "name": "RNA-SI",
+    "repo": "nonodev96/RNA_SI",
+    "description": "Attacks on generative adversarial networks (GANs). Best Master's Thesis Award.",
+    "stack": "PyTorch",
+    "language": "Jupyter Notebook"
+  },
+  {
+    "file": "fastapi-alcazaba",
+    "name": "fastapi-alcazaba",
+    "repo": "nonodev96/fastapi-alcazaba",
+    "description": "Security-minded tools for FastAPI: cache, rate limits, sessions, webhooks, a task queue and more.",
+    "stack": "FastAPI · Pydantic",
+    "language": "Python"
+  },
+  {
+    "file": "arbol-genealogico",
+    "name": "Árbol Genealógico",
+    "repo": "nonodev96/arbol-genealogico",
+    "description": "Family tree editor that runs in the browser and keeps your data on your device.",
+    "stack": "Angular · D3.js",
+    "language": "TypeScript"
+  },
+  {
+    "file": "handsign-multilingual",
+    "name": "handsign-multilingual",
+    "repo": "nonodev96/handsign-multilingual",
+    "description": "Multilingual sign language recognition.",
+    "stack": "Computer vision",
+    "language": "TypeScript"
+  }
+]
