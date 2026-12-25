@@ -7,7 +7,7 @@
     <text x="20" y="82">data on your device.</text>
     <g font-size="13">
       <circle cx="26" cy="109.5" r="6" fill="#3178c6"/>
-      <text x="38" y="114">TypeScript<tspan dx="16">Angular · D3.js</tspan></text>
+      <text x="38" y="114">TypeScript<tspan dx="16">Angular, D3.js</tspan></text>
       
     </g>
   </g>

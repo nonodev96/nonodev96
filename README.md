@@ -93,7 +93,7 @@ I maintain the website of [GDG Jaén](https://gdg-jaen.netlify.app) and its even
 </a>
 </p>
 
-Try them online: [THUMDER](https://thumder.netlify.app/) · [nets4learning](https://simidat.ujaen.es/n4l/) · [arbol-genealogico](https://nonodev96.github.io/arbol-genealogico/) · [handsign-multilingual](https://nonodev96.github.io/handsign-multilingual/)
+Try them online: [THUMDER](https://thumder.netlify.app/), [nets4learning](https://simidat.ujaen.es/n4l/), [arbol-genealogico](https://nonodev96.github.io/arbol-genealogico/), [handsign-multilingual](https://nonodev96.github.io/handsign-multilingual/)
 
 <!-- cards:end -->
 
