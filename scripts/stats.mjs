@@ -14,7 +14,7 @@ const QUERY = `query ($login: String!, $after: String) {
     issues(first: 1) { totalCount }
     followers { totalCount }
     repositories(first: 100, ownerAffiliations: OWNER, after: $after) {
-      nodes { stargazers { totalCount } }
+      nodes { stargazerCount }
       pageInfo { hasNextPage endCursor }
     }
   }
@@ -26,7 +26,7 @@ async function fetchStats() {
   let after = null;
   do {
     ({ user } = await graphql(QUERY, { login: LOGIN, after }));
-    for (const repo of user.repositories.nodes) stars += repo.stargazers.totalCount;
+    for (const repo of user.repositories.nodes) stars += repo.stargazerCount;
     after = user.repositories.pageInfo.hasNextPage ? user.repositories.pageInfo.endCursor : null;
   } while (after);
   return {
