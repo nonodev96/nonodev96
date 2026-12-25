@@ -36,7 +36,7 @@ I maintain the website of [GDG Jaén](https://gdg-jaen.netlify.app) and its even
 <a href="https://github.com/nonodev96/THUMDER">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./cards/thumder-dark.svg">
-    <img src="./cards/thumder-light.svg" alt="THUMDER: Proyecto final de carrera. Simulador DLX https://thumder.netlify.app/" width="480">
+    <img src="./cards/thumder-light.svg" alt="THUMDER: Proyecto final de carrera. Simulador DLX" width="480">
   </picture>
 </a>
 </p>
