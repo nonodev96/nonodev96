@@ -57,7 +57,7 @@ const cardFile = (name, theme) => new URL(`${name}-${theme}.svg`, DIR);
 
 export const hasCard = (name) => Object.keys(THEMES).every((theme) => existsSync(cardFile(name, theme)));
 
-/** Guarda la tarjeta en claro y en oscuro. `draw` recibe los colores del tema. */
+/** Guarda la tarjeta en claro y en oscuro. `draw` recibe los colores del tema y su nombre. */
 export function writeCard(name, draw) {
-  for (const [theme, colors] of Object.entries(THEMES)) writeFileSync(cardFile(name, theme), draw(colors));
+  for (const [theme, colors] of Object.entries(THEMES)) writeFileSync(cardFile(name, theme), draw(colors, theme));
 }

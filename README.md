@@ -102,6 +102,6 @@ I also made a set of [free browser tools](https://nonodev96.github.io/en/tools),
 </p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-custom-rainbow.svg">
-  <img src="./profile-3d-contrib/profile-custom-rainbow-light.svg" alt="3D chart of my GitHub contributions over the last year, with my most used languages" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./cards/contributions-dark.svg">
+  <img src="./cards/contributions-light.svg" alt="3D chart of my GitHub contributions over the last year, with my most used languages" width="100%">
 </picture>
