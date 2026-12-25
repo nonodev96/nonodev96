@@ -40,8 +40,8 @@ function fitTopics(topics, used) {
 
 /** Une los datos de GitHub con los de reserva. */
 function merge({ repo, fallback = {} }, info) {
-  // Una descripción que solo es un enlace no sirve como texto.
-  const description = /^https?:\/\/\S+$/.test(info?.description || '') ? '' : info?.description;
+  // La tarjeta ya es un enlace: las direcciones dentro de la descripción sobran.
+  const description = info?.description?.replace(/https?:\/\/\S+/g, '').trim();
   return {
     name: info?.name || repo.split('/')[1],
     description: description || fallback.description || '',
