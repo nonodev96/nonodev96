@@ -3,8 +3,8 @@
 // nombre, la descripción, los temas, el lenguaje, la web y las estrellas salen
 // de la API de GitHub. Lo que haya en "fallback" se usa si GitHub no lo tiene.
 // Uso: node scripts/cards.mjs  (GITHUB_TOKEN es opcional)
-import { readFileSync, writeFileSync } from 'node:fs';
-import { esc, FONT, fetchRepo, hasCard, icon, WIDTH, writeCard } from './common.mjs';
+import { readFileSync } from 'node:fs';
+import { esc, FONT, fetchRepo, fillReadme, hasCard, icon, WIDTH, writeCard } from './common.mjs';
 
 const LINE_CHARS = 62;
 const FOOTER_CHARS = 48;
@@ -31,7 +31,7 @@ function wrap(text) {
 function fitTopics(topics, used) {
   let text = '';
   for (const topic of topics) {
-    const next = text ? `${text} · ${topic}` : topic;
+    const next = text ? `${text}, ${topic}` : topic;
     if (used + next.length > FOOTER_CHARS) break;
     text = next;
   }
@@ -95,7 +95,6 @@ const readmeCard = (file, project) => `<p>
 </a>
 </p>`;
 
-const README = new URL('../README.md', import.meta.url);
 const list = JSON.parse(readFileSync(new URL('../cards/projects.json', import.meta.url), 'utf8'));
 
 const projects = [];
@@ -121,12 +120,11 @@ if (complete) {
   const demos = projects
     .filter(([, p]) => p.homepage)
     .map(([, p]) => `[${p.name}](${p.homepage})`);
-  const block = [
-    ...projects.map(([file, p]) => readmeCard(file, p)),
-    ...(demos.length ? [`Try them online: ${demos.join(' · ')}`] : [])
-  ].join('\n\n');
-  const readme = readFileSync(README, 'utf8');
-  const marks = /(<!-- cards:start -->)[\s\S]*(<!-- cards:end -->)/;
-  if (!marks.test(readme)) throw new Error('Faltan las marcas cards:start y cards:end en el README');
-  writeFileSync(README, readme.replace(marks, (_, start, end) => `${start}\n\n${block}\n\n${end}`));
+  fillReadme(
+    'cards',
+    [
+      ...projects.map(([file, p]) => readmeCard(file, p)),
+      ...(demos.length ? [`Try them online: ${demos.join(', ')}`] : [])
+    ].join('\n\n')
+  );
 }

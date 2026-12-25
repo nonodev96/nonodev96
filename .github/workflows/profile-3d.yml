@@ -11,8 +11,9 @@ jobs:
     name: Generate profile cards
     steps:
       - uses: actions/checkout@v6
-      - name: Draw the cards
+      - name: Update the README and its cards
         run: |
+          node scripts/writing.mjs
           node scripts/cards.mjs
           node scripts/stats.mjs
           node scripts/contributions.mjs

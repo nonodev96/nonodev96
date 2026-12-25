@@ -1,9 +1,10 @@
 // Lo que comparten las tarjetas: colores, iconos y acceso a la API de GitHub.
-import { existsSync, writeFileSync } from 'node:fs';
+import { existsSync, readFileSync, writeFileSync } from 'node:fs';
 
 const API = process.env.GITHUB_API_URL || 'https://api.github.com';
 const GRAPHQL = process.env.GITHUB_GRAPHQL_URL || 'https://api.github.com/graphql';
 const DIR = new URL('../cards/', import.meta.url);
+const README = new URL('../README.md', import.meta.url);
 
 export const WIDTH = 480;
 export const FONT = `font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif"`;
@@ -60,4 +61,12 @@ export const hasCard = (name) => Object.keys(THEMES).every((theme) => existsSync
 /** Guarda la tarjeta en claro y en oscuro. `draw` recibe los colores del tema y su nombre. */
 export function writeCard(name, draw) {
   for (const [theme, colors] of Object.entries(THEMES)) writeFileSync(cardFile(name, theme), draw(colors, theme));
+}
+
+/** Cambia lo que hay en el README entre las marcas `<!-- name:start -->` y `<!-- name:end -->`. */
+export function fillReadme(name, content) {
+  const readme = readFileSync(README, 'utf8');
+  const marks = new RegExp(`(<!-- ${name}:start -->)[\\s\\S]*(<!-- ${name}:end -->)`);
+  if (!marks.test(readme)) throw new Error(`Faltan las marcas ${name}:start y ${name}:end en el README`);
+  writeFileSync(README, readme.replace(marks, (_, start, end) => `${start}\n\n${content}\n\n${end}`));
 }

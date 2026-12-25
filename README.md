@@ -7,7 +7,7 @@
 
 I build SaaS products end to end, from the backend to the cloud, and applied AI solutions. I hold an MSc in Computer Security, and before my current job I spent over two years researching AI and cybersecurity at the University of Jaén, Spain.
 
-**[Website](https://nonodev96.github.io/en)** ([español](https://nonodev96.github.io/)) · **[Blog](https://nonodev96.github.io/en/blog)** · **[CV](https://nonodev96.github.io/en/cv)** · **[LinkedIn](https://www.linkedin.com/in/antonio-mudarra-machuca)**
+**[Website](https://nonodev96.github.io/en)** ([español](https://nonodev96.github.io/)), **[Blog](https://nonodev96.github.io/en/blog)**, **[CV](https://nonodev96.github.io/en/cv)**, **[LinkedIn](https://www.linkedin.com/in/antonio-mudarra-machuca)**
 
 ## Tech stack
 
@@ -20,11 +20,18 @@ I build SaaS products end to end, from the backend to the cloud, and applied AI 
 
 ## Writing and talks
 
+<!-- writing:start -->
+
 - [An introduction to attacks and defences for AI models](https://nonodev96.github.io/en/blog/introduccion-ataques-defensas-ia/)
-- [Attacks on GANs with ReD explained](https://nonodev96.github.io/en/blog/ataques-gan-red/)
-- [Quantum computing from scratch](https://nonodev96.github.io/en/blog/computacion-cuantica-desde-cero/)
+- [Google Analytics 4 and Google Tag Manager in Angular, GDPR compliant](https://nonodev96.github.io/en/blog/google-analytics-tag-manager-angular-rgpd/)
+- [Adversarial attacks explained with a PyTorch example](https://nonodev96.github.io/en/blog/ataques-adversarios-fgsm-pytorch/)
 - [From Docker Compose to production with Traefik](https://nonodev96.github.io/en/blog/docker-compose-produccion-traefik/)
-- Workshop: [Introduction to AI with high-efficiency containers](https://github.com/nonodev96/taller-gdg) (in Spanish)
+- [Introducing fastapi-alcazaba](https://nonodev96.github.io/en/blog/fastapi-alcazaba/)
+- Talk: [Introduction to Docker](https://nonodev96.github.io/en/talks/introduccion-docker/) (in Spanish)
+- Workshop: [Introduction to AI with high-efficiency containers (part 1)](https://github.com/nonodev96/taller-gdg/tree/main/parte-1) (in Spanish)
+- Workshop: [Introduction to AI with high-efficiency containers (part 2)](https://github.com/nonodev96/taller-gdg/tree/main/parte-2) (in Spanish)
+
+<!-- writing:end -->
 
 I maintain the website of [GDG Jaén](https://gdg-jaen.netlify.app) and its events, such as DevFest and IngeniaTech, and help out with the association.
 
