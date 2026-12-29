@@ -1,0 +1,13 @@
+# Actualizaciones de las acciones de GitHub, una vez al mes y en una sola PR.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly
+    # Una semana de espera: las versiones con código malicioso suelen retirarse antes.
+    cooldown:
+      default-days: 7
+    groups:
+      acciones:
+        patterns: ['*']
